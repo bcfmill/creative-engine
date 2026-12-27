@@ -1,0 +1,101 @@
+[
+  {
+    "role": "editorial_serif",
+    "family": "Newsreader",
+    "source": "@fontsource/newsreader@5.3.1",
+    "file": "newsreader-latin-400-normal.woff2",
+    "sha256": "e66067814f1c672d33a457e4f4d102c818b481420e2234cf685ebdbf2f443904",
+    "license_file": "newsreader-OFL.txt",
+    "license_sha256": "26028ec4e13b650065fa525a09532176f8a668b76ff849ea01c564a7480f91e7",
+    "weight": 400,
+    "style": "normal"
+  },
+  {
+    "role": "geometric_sans",
+    "family": "Space Grotesk",
+    "source": "@fontsource/space-grotesk@5.3.1",
+    "file": "space-grotesk-latin-400-normal.woff2",
+    "sha256": "65fd17fcbd2e2f522940b5f67ead3d23329e02891aa5495e74d11a499c0b0673",
+    "license_file": "space-grotesk-OFL.txt",
+    "license_sha256": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
+    "weight": 400,
+    "style": "normal"
+  },
+  {
+    "role": "high_contrast",
+    "family": "Bodoni Moda",
+    "source": "@fontsource/bodoni-moda@5.3.1",
+    "file": "bodoni-moda-latin-400-normal.woff2",
+    "sha256": "e2863d3bbe2e094f1ce98053ee3c6200cfa35f82b9f4cc6fd95fbaead4125d4f",
+    "license_file": "bodoni-moda-OFL.txt",
+    "license_sha256": "6c64f717433eadd29b058d6254fe25c1ee2d249ce3772f843bb21f73285779c2",
+    "weight": 400,
+    "style": "normal"
+  },
+  {
+    "role": "technical_mono",
+    "family": "IBM Plex Mono",
+    "source": "@fontsource/ibm-plex-mono@5.3.2",
+    "file": "ibm-plex-mono-latin-400-normal.woff2",
+    "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f",
+    "license_file": "ibm-plex-mono-OFL.txt",
+    "license_sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+    "weight": 400,
+    "style": "normal"
+  },
+  {
+    "role": "editorial_serif",
+    "family": "Newsreader",
+    "source": "@fontsource/newsreader@5.3.1",
+    "file": "newsreader-latin-600-normal.woff2",
+    "sha256": "05c91a26d19a61eafe7ce8e0b77eff3fd279ce994dc89f432f4cd06784935e84",
+    "license_file": "newsreader-OFL.txt",
+    "license_sha256": "26028ec4e13b650065fa525a09532176f8a668b76ff849ea01c564a7480f91e7",
+    "weight": 600,
+    "style": "normal"
+  },
+  {
+    "role": "geometric_sans",
+    "family": "Space Grotesk",
+    "source": "@fontsource/space-grotesk@5.3.1",
+    "file": "space-grotesk-latin-600-normal.woff2",
+    "sha256": "685bbbf69fa616df1ef81847c85fc76be097ddfb3468ff2257be54511ab3130f",
+    "license_file": "space-grotesk-OFL.txt",
+    "license_sha256": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
+    "weight": 600,
+    "style": "normal"
+  },
+  {
+    "role": "geometric_sans",
+    "family": "Space Grotesk",
+    "source": "@fontsource/space-grotesk@5.3.1",
+    "file": "space-grotesk-latin-700-normal.woff2",
+    "sha256": "35f8aec56cfd5cbfdb03cc68733a54a0b05bb3617ffcd5fd332badc0b045ca55",
+    "license_file": "space-grotesk-OFL.txt",
+    "license_sha256": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
+    "weight": 700,
+    "style": "normal"
+  },
+  {
+    "role": "high_contrast",
+    "family": "Bodoni Moda",
+    "source": "@fontsource/bodoni-moda@5.3.1",
+    "file": "bodoni-moda-latin-600-normal.woff2",
+    "sha256": "a4975772d313f22af5758888ce83dad5001e9a3afb9cf8bde805ad1c5caeaacc",
+    "license_file": "bodoni-moda-OFL.txt",
+    "license_sha256": "6c64f717433eadd29b058d6254fe25c1ee2d249ce3772f843bb21f73285779c2",
+    "weight": 600,
+    "style": "normal"
+  },
+  {
+    "role": "technical_mono",
+    "family": "IBM Plex Mono",
+    "source": "@fontsource/ibm-plex-mono@5.3.2",
+    "file": "ibm-plex-mono-latin-600-normal.woff2",
+    "sha256": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1",
+    "license_file": "ibm-plex-mono-OFL.txt",
+    "license_sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
+    "weight": 600,
+    "style": "normal"
+  }
+]

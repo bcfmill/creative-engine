@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creative-engine"
+version = "0.1.0"
+description = "Model-independent creative direction and offline website verification"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7,<3.0",
+    "playwright>=1.48",
+    "beautifulsoup4>=4.12",
+    "numpy>=1.26",
+    "Pillow>=10.0",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+api = ["openai>=1.70", "python-dotenv>=1.0"]
+test = ["pytest>=8.3", "openai>=1.70", "python-dotenv>=1.0"]
+
+[project.scripts]
+creative-engine = "creative_engine.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "browser: requires a working local Playwright Chromium",
+    "live_llm: calls the configured live model endpoint",
+]
+
+[tool.setuptools.package-data]
+"creative_engine.domains.web.v3" = ["resources/*"]

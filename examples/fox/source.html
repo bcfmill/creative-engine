@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Give foxes room — Living Earth</title>
+<style>
+  :root {
+    --lilac: #d6b8ff;
+    --lime: #dcff45;
+    --ink: #17151a;
+    --paper: #f5f0dc;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: auto; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--ink);
+    font-family: "Space Grotesk", sans-serif;
+  }
+  img { display: block; width: 100%; height: auto; }
+  .track { --progress: 0; position: relative; }
+  .stage {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    min-height: 390px;
+    overflow: hidden;
+  }
+  .opening {
+    height: 220svh;
+    min-height: 858px;
+    background: var(--lilac);
+  }
+  .opening .stage { background: var(--lilac); }
+  .opening-word {
+    position: absolute;
+    z-index: 2;
+    top: 26%;
+    left: 4%;
+    margin: 0;
+    font-size: clamp(5rem, 12.5vw, 12.5rem);
+    font-weight: 700;
+    letter-spacing: -.085em;
+    line-height: .82;
+  }
+  .opening-image {
+    position: absolute;
+    top: 29%;
+    left: 55%;
+    width: min(38%, 570px);
+    margin: 0;
+  }
+  .opening-advice {
+    position: absolute;
+    left: 7%;
+    bottom: 8%;
+    width: min(620px, 70%);
+    margin: 0;
+    font-size: clamp(2rem, 4.8vw, 5rem);
+    font-weight: 700;
+    letter-spacing: -.06em;
+    line-height: .98;
+  }
+  .opening {
+    --retreat: clamp(0, calc((var(--progress) - .12) * 1.8), 1);
+    --reveal: clamp(0, calc((var(--progress) - .35) * 3), 1);
+  }
+  .opening-word {
+    transform: translate(calc(var(--retreat) * -3vw), calc(var(--retreat) * -12vh));
+  }
+  .opening-advice {
+    opacity: var(--reveal);
+    transform: translateY(calc((1 - var(--reveal)) * 25px));
+  }
+
+  .sleep {
+    min-height: 115svh;
+    padding: clamp(38px, 6vw, 90px) clamp(24px, 5vw, 76px) 0;
+    display: flex;
+    flex-direction: column;
+    background: #b9c884;
+  }
+  .sleep-head {
+    align-self: flex-end;
+    width: min(65%, 800px);
+  }
+  .sleep h2 {
+    margin: 0;
+    font-size: clamp(4rem, 9vw, 9rem);
+    font-weight: 700;
+    line-height: .87;
+    letter-spacing: -.075em;
+  }
+  .sleep-bottom {
+    display: flex;
+    align-items: flex-end;
+    gap: clamp(24px, 5vw, 80px);
+    margin-top: auto;
+    padding-top: 10vh;
+  }
+  .sleep figure {
+    width: min(60%, 780px);
+    flex: none;
+    margin: 0;
+  }
+  .sleep p {
+    max-width: 290px;
+    margin: 0 0 clamp(28px, 5vw, 70px);
+    font-size: clamp(1.15rem, 1.8vw, 1.6rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -.035em;
+  }
+
+  .passing {
+    height: 220svh;
+    min-height: 858px;
+    background: #17151a;
+    color: var(--paper);
+  }
+  .passing .stage { background: #17151a; }
+  .passing-image {
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    width: min(52%, 760px);
+    margin: 0;
+  }
+  .passing-copy {
+    position: absolute;
+    z-index: 1;
+    left: 5%;
+    bottom: 9%;
+    width: 65%;
+  }
+  .passing h2 {
+    margin: 0;
+    font-size: clamp(4rem, 8.5vw, 9rem);
+    line-height: .88;
+    letter-spacing: -.075em;
+  }
+  .passing p {
+    max-width: 340px;
+    margin: 1.8rem 0 0;
+    color: var(--lime);
+    font-size: clamp(1.1rem, 1.7vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -.03em;
+  }
+  .passing {
+    --departure: clamp(0, calc((var(--progress) - .18) * 1.5), 1);
+  }
+  .passing-image {
+    transform: translateY(calc(var(--departure) * -120vh));
+  }
+
+  @media (max-width: 600px) {
+
+
+    .opening-word {
+      top: 10%;
+      left: 7%;
+      font-size: clamp(4.1rem, 19vw, 7rem);
+    }
+    .opening-image {
+      top: 34%;
+      left: 17%;
+      width: 76%;
+    }
+    .opening-advice {
+      left: 7%;
+      bottom: 8%;
+      width: 86%;
+      font-size: clamp(2.2rem, 9vw, 3.5rem);
+    }
+    .opening-word {
+      transform: translate(calc(var(--retreat) * -2vw), calc(var(--retreat) * -5vh));
+    }
+    .sleep {
+      min-height: 105svh;
+      padding: 44px 24px 0;
+    }
+    .sleep-head { width: 100%; }
+    .sleep h2 { font-size: clamp(3.9rem, 15vw, 6rem); }
+    .sleep-bottom {
+      display: flex;
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      gap: 40px;
+      padding-top: 12vh;
+    }
+    .sleep figure { width: 100%; }
+    .sleep p { width: 85%; margin: 0; }
+    .passing-image {
+      top: 10%;
+      right: 6%;
+      width: 84%;
+    }
+    .passing-copy {
+      left: 7%;
+      bottom: 9%;
+      width: 88%;
+    }
+    .passing h2 { font-size: clamp(3.8rem, 15vw, 6rem); }
+  }
+
+  @media (max-height: 500px) and (min-width: 601px) {
+    .opening-word { top: 22%; font-size: clamp(4.5rem, 11vw, 7rem); }
+    .opening-image { top: 16%; width: 31%; left: 61%; }
+    .opening-advice { bottom: 7%; font-size: 2.4rem; width: 48%; }
+    .passing-image { top: 8%; width: 36%; }
+    .passing h2 { font-size: clamp(3.5rem, 7vw, 5rem); }
+    .passing p { margin-top: .8rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .opening, .passing { height: auto; min-height: 0; }
+    .stage { position: relative; height: auto; min-height: 0; overflow: visible; }
+    .opening .stage, .passing .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2.5rem;
+      padding: 3rem 7%;
+    }
+    .opening-word, .opening-image, .opening-advice,
+    .passing-image, .passing-copy {
+      position: static;
+      width: 100%;
+      max-width: 760px;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+    .opening-word { font-size: clamp(4rem, 12vw, 10rem); }
+    .opening-image { width: min(75%, 570px); align-self: flex-end; }
+    .opening-advice { font-size: clamp(2.2rem, 5vw, 5rem); }
+    .passing-image { width: min(85%, 760px); align-self: flex-end; }
+    .sleep { min-height: 0; }
+    .sleep-bottom { margin-top: 0; }
+  }
+  @media (max-width: 600px) {
+    main { margin-left: 0; }
+    .opening-word { top: 22%; }
+    .sleep h2 { font-size: min(15vw, 6rem); }
+    .passing h2 { font-size: min(15vw, 6rem); }
+  }
+
+@media (min-width: 601px) and (prefers-reduced-motion: no-preference) {
+  .passing-image { width: min(48%, 760px); }
+  .passing-copy { width: 40%; }
+  .passing h2 { font-size: clamp(2.65rem, 6.1vw, 7rem); }
+}
+
+  @media (prefers-reduced-motion: no-preference) {
+    .opening-image {
+      transform: scale(calc(1.12 - .49 * var(--progress)));
+      transform-origin: 56% 46%;
+    }
+    .opening-word { letter-spacing: calc(-.085em + .045em * var(--progress)); }
+    .opening-advice { bottom: 11%; }
+    .opening { height: 248svh; }
+  }
+  @media (max-width: 600px) and (prefers-reduced-motion: no-preference) {
+    .opening-image { left: 11%; width: 78%; top: 36%; }
+    .opening-word { font-size: 22vw; top: 15%; }
+    .opening-advice { font-size: min(8vw, 5vh); }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <section class="opening track" data-track aria-labelledby="opening-title">
+    <div class="stage">
+      <h1 class="opening-word" id="opening-title" data-motion>Closer?</h1>
+      <figure class="opening-image" data-motion>
+        <img src="art.webp" width="1660" height="1106" alt="A pale fox sitting alert among woodland brush.">
+      </figure>
+      <p class="opening-advice" data-motion>Watch from a marked trail.</p>
+    </div>
+  </section>
+
+  <section class="sleep" aria-labelledby="sleep-title">
+    <div class="sleep-head">
+      <h2 id="sleep-title">Use<br>binoculars.</h2>
+    </div>
+    <div class="sleep-bottom">
+      <figure>
+        <img src="photo1.jpg" width="1660" height="1327" alt="A fox curled up asleep in grass.">
+      </figure>
+      <p>A sleeping fox doesn’t need a visitor. Watch quietly from the trail.</p>
+    </div>
+  </section>
+
+  <section class="passing track" data-track aria-labelledby="passing-title">
+    <div class="stage">
+      <figure class="passing-image" data-motion>
+        <img src="photo2.jpg" width="1660" height="1245" alt="A trail camera photograph of a fox balancing on a fallen log.">
+      </figure>
+      <div class="passing-copy">
+        <h2 id="passing-title">Let it leave.<br>Don’t follow.</h2>
+        <p>The space you leave is part of the encounter.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

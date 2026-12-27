@@ -1,0 +1,29 @@
+{
+  "concepts": [
+    {
+      "name": "The Space You Leave",
+      "reader_outcome": "Feel the impulse to approach, then practice stepping back: stay on a marked trail, use binoculars and let a fox leave without following.",
+      "spatial_idea": "The pale fox in art.webp sits off-center in a small, un-darkened photograph surrounded by an unusually large field of acidic lilac. Oversized words press toward the fox but stop short; their gap is the subject.",
+      "sequence": "Opening: a single invitation, “Closer?”, points toward the fox. Scrolling moves the words away instead of enlarging the photograph, revealing “Watch from a marked trail.” Halfway, the sleeping fox appears low in a wide field of grass-colored negative space, with “Use binoculars” set at its edge. Exit: the trail-camera fox balances on its log; “Let it leave. Don’t follow” remains after the photograph moves out of view.",
+      "motion_and_reversal": "The text retreats while each photograph stays still long enough to be seen. Scrolling backward returns the words without making the fox appear to react. Reduced motion uses immediate state changes.",
+      "mobile": "The empty field becomes vertical breathing room. The foxes remain legible in uncropped or carefully fitted images; a short swipe moves the words away without requiring precise touch.",
+      "risk": "The restraint could feel too subtle for an activist campaign; the oversized, insistent type must carry its force.",
+      "transfers": {
+        "R1": "Keep one typographic axis through changing fields, without copying the spine or tile layout."
+      }
+    },
+    {
+      "name": "Hold the Trail",
+      "reader_outcome": "Rehearse staying on a marked trail through three distinct encounters, ending by allowing a passing fox to leave.",
+      "spatial_idea": "A single thick, irregular typographic line carries the reader’s sentence across the page. The three documentary photographs sit at different angles to it, never in matching frames. The line is a graphic reading path, not a representation of an actual trail.",
+      "sequence": "Opening: the line begins as “STAY” beside the seated fox in art.webp, then continues as “ON A MARKED TRAIL.” Following the sentence downward brings the reader to the sleeping fox, nearly merged with its grass; a small interruption reads “Use binoculars.” Halfway, the line folds around the photograph rather than crossing it. At the trail-camera log photograph, its final words turn away: “Let the fox leave. Don’t follow.” The exit is the unfinished-looking end of the line in generous blank space.",
+      "motion_and_reversal": "Scroll reveals the continuous sentence in reading order; the photographs remain still. Reverse scrolling restores earlier words. A static, fully readable version is available for reduced motion.",
+      "mobile": "The line becomes a vertical sentence with natural line breaks. Photographs fit the screen between its turns, and ordinary scrolling follows the same order.",
+      "risk": "A graphic path could be mistaken for a mapped route or feel more illustrative than visceral. It loses to the first choice’s direct experience of making room.",
+      "transfers": {
+        "R2": "Adapt the idea of a thought becoming a spatial object, driven by the reader rather than a timer."
+      }
+    }
+  ],
+  "recommendation": "The Space You Leave"
+}

@@ -1,0 +1,39 @@
+{
+  "brief": "Give foxes room. A walker wants to get closer. Turn that urge into a gesture of restraint. Show three separate encounters. Stay on a marked trail, use binoculars and let the fox leave. No invented distances or claims of official affiliation.",
+  "references": [
+    {
+      "url": "https://starface.world/",
+      "desktop": "A strong vertical color persists as adjacent imagery changes.",
+      "phone": "The color shifts to the top edge.",
+      "limitation": "Borrow continuity without copying a storefront."
+    },
+    {
+      "url": "https://en.manayerbamate.com/",
+      "desktop": "An opening phrase becomes an object and moves through the page.",
+      "phone": "Keep one readable idea as space contracts.",
+      "limitation": "Use the relationship of type and movement, without borrowing artwork."
+    }
+  ],
+  "pictures": [
+    {
+      "file": "photos/7.jpg",
+      "description": "A pale seated fox in brush, face around 40% from left.",
+      "credit": "GlacierNPS · Red Fox · Public domain · Resized for display · https://commons.wikimedia.org/wiki/File:Red_Fox_%28Vulpes_vulpes%29_%2848490221346%29.jpg"
+    },
+    {
+      "file": "photos/9.jpg",
+      "description": "A curled sleeping fox, face to the left, nearly the color of the grass.",
+      "credit": "Don Freiday · USFWS · Red fox · Public domain · Resized for display · https://commons.wikimedia.org/wiki/File:Red_fox_by_Don_Freiday_%288574257465%29.jpg"
+    },
+    {
+      "file": "photos/6.jpg",
+      "description": "Trail camera photograph of a fox balancing on a log. Retain the documentary nature.",
+      "credit": "National Park Service · Red fox · Public domain · Resized for display · https://commons.wikimedia.org/wiki/File:Red_fox_%28Vulpes_vulpes%29_%281b1d95b5-fbfc-46b1-9b78-b2d3d7155bdf%29.JPG"
+    }
+  ],
+  "avoid": [
+    "faux park branding",
+    "italics",
+    "generic top bar"
+  ]
+}
