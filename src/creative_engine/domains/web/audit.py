@@ -33,7 +33,35 @@ def discover(html):
 
 
 MAP = """()=> {
- const out=[], alerts=[], boxes=[];
+ const out=[], alerts=[], boxes=[], crops=[];
+ // A photo's border box can be much larger than its visible aperture.
+ function inspectCrop(el,r,s){
+   let l=Math.max(0,r.left),t=Math.max(0,r.top);
+   let right=Math.min(innerWidth,r.right),bottom=Math.min(innerHeight,r.bottom);
+   let clipped=false, exact=true;
+   const masks=[];
+   for(let a=el;a&&a!==document;a=a.parentElement){
+     const cs=getComputedStyle(a), b=a.getBoundingClientRect();
+     const mask=cs.clipPath;
+     if(mask==='none')continue;
+     clipped=true;
+     masks.push(mask.slice(0,128));
+     if(!mask.startsWith('inset(')||!mask.endsWith(')')){exact=false;continue}
+     const sides=mask.slice(6,-1).split(' round ')[0].trim().split(' ');
+     if(!sides.every(v=>/^-?[0-9.]+(?:px|%)$/.test(v))){exact=false;continue}
+     const [u,v=u,d=u,w=v]=sides;
+     const px=(val,dim)=>parseFloat(val)*(val.endsWith('%')?dim/100:1);
+     l=Math.max(l,b.left+px(w,b.width)); right=Math.min(right,b.right-px(v,b.width));
+     t=Math.max(t,b.top+px(u,b.height)); bottom=Math.min(bottom,b.bottom-px(d,b.height));
+   }
+   if(!clipped||crops.length>=12)return;
+   const width=Math.max(0,right-l),height=Math.max(0,bottom-t);
+   const visible_box=exact?[l,t,width,height].map(Math.round):null;
+   crops.push({box:[r.x,r.y,r.width,r.height].map(Math.round),visible_box,
+     masks,fit:s.objectFit,position:s.objectPosition});
+   if(exact&&width*height<.06*innerWidth*innerHeight&&r.width*r.height>.18*innerWidth*innerHeight)
+     alerts.push(['small image aperture',visible_box]);
+ }
  for(const el of document.querySelectorAll('h1,h2,h3,p,a,button,summary,img,figcaption,li,blockquote')){
    const r=el.getBoundingClientRect(),s=getComputedStyle(el);
    if(!r.width||!r.height||r.bottom<0||r.top>innerHeight||s.visibility!=='visible')continue;
@@ -41,6 +69,7 @@ MAP = """()=> {
    for(let a=el;a;a=a.parentElement)if(+getComputedStyle(a).opacity<.45){shown=false;break}
    if(!shown || el.closest('[data-photo-credits]'))continue;
    const tag=el.tagName;
+   if(tag==='IMG')inspectCrop(el,r,s);
    const rect=[r.x,r.y,r.width,r.height].map(Math.round);
    const label=tag==='IMG'?'photo':el.innerText.trim().slice(0,32);
    if(!label)continue;
@@ -60,7 +89,7 @@ MAP = """()=> {
    }
    boxes.push([el,label,lines]);
  }
- return {y:Math.round(scrollY),viewport:[innerWidth,innerHeight],out,alerts:alerts.slice(0,8)};
+ return {y:Math.round(scrollY),viewport:[innerWidth,innerHeight],out,crops,alerts:alerts.slice(0,8)};
 }"""
 
 

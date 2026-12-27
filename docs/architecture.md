@@ -11,3 +11,7 @@
 ## Scope
 
 The current workflow targets scrolling, self-contained photo stories. A backend, real forms, external analytics, streaming video and arbitrary remote scripts are outside its output contract. Graphical judgment, rights clearance, live accessibility testing and editorial fact-checking remain separate work. Run untrusted material only in an isolated environment.
+
+### What a text-only reviewer sees
+
+An image can have a large layout box even when a parent clips away almost all of it. In each layout map, crops records the image rectangle, mask, object position and fit. For simple axis-aligned CSS inset masks the reviewer also gets an estimated visible rectangle in viewport pixels. A small aperture is a review prompt. It can be intentional. Unsupported mask shapes leave the visible rectangle unknown. This estimate cannot recognize a subject or account for every transformed or occluded layer.
